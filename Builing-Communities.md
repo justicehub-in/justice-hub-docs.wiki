@@ -3,6 +3,7 @@
 * [Why You Need a Motivation Statement](https://weallcount.com/2019/05/31/why-you-need-a-motivation-statement/)
 * [Sustainable community development: from what's wrong to what's strong](https://www.youtube.com/watch?v=a5xR4QB1ADw)
 * [Digital Skills Workshops for Nonprofit & Government Professionals ](https://civichall.org/dlc/)
+* [Web annotations](https://web.hypothes.is/)
 
 Existing communities:
 * [PublicLab](https://publiclab.org/about)
