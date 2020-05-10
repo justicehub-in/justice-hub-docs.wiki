@@ -4,6 +4,7 @@
 * [Sustainable community development: from what's wrong to what's strong](https://www.youtube.com/watch?v=a5xR4QB1ADw)
 * [Digital Skills Workshops for Nonprofit & Government Professionals ](https://civichall.org/dlc/)
 * [Web annotations](https://web.hypothes.is/)
+* [Peeragogy Handbook](https://peeragogy.github.io/)
 
 Existing communities:
 * [PublicLab](https://publiclab.org/about)
