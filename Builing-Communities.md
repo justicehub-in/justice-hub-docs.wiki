@@ -5,9 +5,11 @@
 * [Digital Skills Workshops for Nonprofit & Government Professionals ](https://civichall.org/dlc/)
 * [Web annotations](https://web.hypothes.is/)
 * [Peeragogy Handbook](https://peeragogy.github.io/)
+* [Data Communities and Those Who Build Them - CSVConf5](https://docs.google.com/presentation/d/1jT3LGFVQLIRHLOEv7D6HRDzPd8gBQBbzfCXglA0bYcE/edit#slide=id.g77e10896d6_0_119)
 
 Existing communities:
 * [PublicLab](https://publiclab.org/about)
+* [Open News](https://opennews.org/)
 
 Fund Raising:
 * [3 ways to be a more effective fundraiser](https://www.ted.com/talks/kara_logan_berlin_3_ways_to_be_a_more_effective_fundraiser)
