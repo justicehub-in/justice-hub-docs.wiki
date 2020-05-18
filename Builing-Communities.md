@@ -7,6 +7,7 @@
 * [Peeragogy Handbook](https://peeragogy.github.io/)
 * [Data Communities and Those Who Build Them - CSVConf5](https://docs.google.com/presentation/d/1jT3LGFVQLIRHLOEv7D6HRDzPd8gBQBbzfCXglA0bYcE/edit#slide=id.g77e10896d6_0_119)
 * [Journalism - Community Circles](https://journalists.org/programs/community-circles/)
+* [Online Collaboration Cafe](https://github.com/alan-turing-institute/the-turing-way/blob/master/project_management/online-collaboration-cafe.md)
 
 Existing communities:
 * [PublicLab](https://publiclab.org/about)
