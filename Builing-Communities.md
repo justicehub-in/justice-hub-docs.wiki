@@ -1,3 +1,4 @@
+* [The Pledge](https://docs.google.com/document/d/1A-FO3tqHMEswr7ceYcCJMokqqcAxM1ek3ID06fRAZe4)
 * [Turning toward: connecting under quarantine](https://citizenstout.substack.com/p/turning-toward-connecting-under-quarantine) - _On the transformative potential of small groups_
 * [The Community Canvas](https://community-canvas.org/)
 * [Why You Need a Motivation Statement](https://weallcount.com/2019/05/31/why-you-need-a-motivation-statement/)
